@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Wedding Invitation</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="page-bg"></div>
+
+  <main class="invitation-wrapper">
+    <section class="invite-card">
+      <p class="small-heading top-invite-line">This Is An Exclusive Invitation For You</p>
+
+      <p class="family-line">Together With Their Families</p>
+
+      <div class="single-couple-section">
+        <h1 class="single-name">Adil</h1>
+        <div class="single-heart">♡</div>
+        <h1 class="single-name">Afna Shirin</h1>
+      </div>
+
+      <div class="ceremony-section">
+        <div class="ceremony-line"></div>
+        <p class="ceremony-title">Nikkah Ceremony</p>
+        <div class="ceremony-line"></div>
+      </div>
+
+      <p class="presence-line">Request The Honor Of Your Presence</p>
+
+      <div class="date-box">
+        <div class="date-part">
+          <span class="month">MAY</span>
+          <span class="sub">2026, Sunday</span>
+        </div>
+        <div class="date-center">10</div>
+        <div class="date-part time-box">
+          <span class="time">11 AM</span>
+        </div>
+      </div>
+
+      <p class="islamic-date">23 Dhu'l-Qi'dah 1447</p>
+
+      <div class="venue">
+        <h3>VKH Convention Centre</h3>
+        <p>📍 Nannambra, Malappuram</p>
+      </div>
+      <div class="map-container">
+  <iframe
+    src="https://www.google.com/maps?q=VKH+Convention+Centre+Nannambra&output=embed"
+    width="100%"
+    height="250"
+    style="border:0;"
+    allowfullscreen=""
+    loading="lazy">
+  </iframe>
+</div>
+
+      <div class="countdown-section">
+        <p class="countdown-title">Countdown To Reception</p>
+        <div class="countdown-boxes">
+          <div class="count-item">
+            <span id="days">00</span>
+            <small>Days</small>
+          </div>
+          <div class="count-item">
+            <span id="hours">00</span>
+            <small>Hours</small>
+          </div>
+          <div class="count-item">
+            <span id="minutes">00</span>
+            <small>Mins</small>
+          </div>
+          <div class="count-item">
+            <span id="seconds">00</span>
+            <small>Secs</small>
+          </div>
+        </div>
+      </div>
+
+      <div class="rsvp-choice">
+        <p class="rsvp-title">Will You Attend?</p>
+        <div class="rsvp-buttons">
+          <button id="attendBtn" class="btn yes-btn">✓ Yes, In Sha Allah!</button>
+          <button id="declineBtn" class="btn no-btn">✕ Unfortunately, I can’t make it</button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- RSVP MODAL -->
+  <div id="rsvpModal" class="modal hidden">
+    <div class="modal-overlay"></div>
+
+    <div class="modal-content">
+      <button id="closeModal" class="close-btn">×</button>
+
+      <div id="formStep">
+        <h2>Wonderful!</h2>
+        <p class="modal-subtitle">Please share your details</p>
+
+        <form id="rsvpForm">
+          <div class="form-group">
+            <label for="guestName">Your Name</label>
+            <input type="text" id="guestName" placeholder="Enter your full name" required />
+          </div>
+
+          <div class="form-group">
+            <label>How many family members will attend?</label>
+            <div class="guest-counter">
+              <button type="button" id="minusBtn" class="counter-btn">−</button>
+              <span id="guestCount">1</span>
+              <button type="button" id="plusBtn" class="counter-btn">+</button>
+            </div>
+            <small>Including yourself</small>
+          </div>
+
+          <div class="form-group">
+            <label for="message">Message (Optional)</label>
+            <textarea id="message" rows="4" placeholder="Write a blessing or short message"></textarea>
+          </div>
+
+          <button type="submit" class="submit-btn">Submit</button>
+        </form>
+      </div>
+
+      <div id="successStep" class="hidden success-box">
+        <h2>Thank You!</h2>
+        <p>We’re so happy you’ll be joining us.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- FUNNY DECLINE POPUP -->
+  <div id="declineModal" class="modal hidden">
+    <div class="modal-overlay"></div>
+
+    <div class="modal-content funny-modal">
+      <button id="closeDeclineModal" class="close-btn">×</button>
+      <h2>Ahem... 😄</h2>
+      <p class="funny-text">
+        You can’t leave that easily!<br />
+        We already imagined you at the wedding table.
+      </p>
+      <button id="funnyOkBtn" class="submit-btn">Okay, I’ll think again</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
