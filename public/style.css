@@ -455,6 +455,15 @@ body {
     grid-template-columns: 1fr;
   }
 
+  .date-part,
+  .date-center {
+    min-height: 80px;
+  }
+
+  .date-center {
+    font-size: 48px;
+  }
+
   .date-center {
     border-left: none;
     border-right: none;
