@@ -1,1 +1,30 @@
+<<<<<<< HEAD
 []
+=======
+[
+  {
+    "id": 1776163163878,
+    "guestName": "Shareef",
+    "attending": true,
+    "totalGuests": 4,
+    "message": "God Bless You",
+    "submittedAt": "2026-04-14T10:39:23.878Z"
+  },
+  {
+    "id": 1776163289511,
+    "guestName": "Shareef",
+    "attending": true,
+    "totalGuests": 3,
+    "message": "rrr",
+    "submittedAt": "2026-04-14T10:41:29.511Z"
+  },
+  {
+    "id": 1776163347188,
+    "guestName": "Shareef",
+    "attending": true,
+    "totalGuests": 3,
+    "message": "",
+    "submittedAt": "2026-04-14T10:42:27.188Z"
+  }
+]
+>>>>>>> 6f8ff222f3a158316b0c28da831c3f5af9e2a925
